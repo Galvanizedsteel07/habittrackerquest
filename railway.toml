@@ -1,6 +1,6 @@
 [build]
 builder = "nixpacks"
-buildCommand = "pip install -r requirements.txt && npm install && npm run build"
+buildCommand = "npm run build"
 
 [deploy]
 startCommand = "npm run start"

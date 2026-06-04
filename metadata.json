@@ -1,0 +1,6 @@
+{
+  "name": "Habit Quest",
+  "description": "A gamified habit tracker with interactive calendar task tracking, custom achievements, focus timers, and a sleek dark/light mode toggle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
